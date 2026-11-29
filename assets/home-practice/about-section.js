@@ -4,8 +4,8 @@
 
   // Defaults are registered in the existing content editor for live editing.
   const profile = {
-    statement: '在这里，\n写下我的自我陈述。',
-    description: '关于我的经历、思考，以及接下来想做的事。',
+    statement: '从像素秩序，\n到智能系统。',
+    description: '关于我如何连接设计、全栈工程与模型实验，以及正在寻找的同行者。',
     photo: '/assets/uploads/home-about-portrait.webp',
     photoAlt: '个人照片',
   };
@@ -30,7 +30,7 @@
 
     const copy = element('div', 'home-about-copy');
     copy.append(
-      element('p', 'home-about-eyebrow', '自我陈述 · 待补充'),
+      element('p', 'home-about-eyebrow', '关于我'),
       element('p', 'home-about-statement', profile.statement),
       element('p', 'home-about-description', profile.description),
     );
@@ -39,9 +39,9 @@
     const photo = element('div', 'home-about-photo');
     const placeholder = element('div', 'home-about-photo-placeholder');
     placeholder.setAttribute('role', 'img');
-    placeholder.setAttribute('aria-label', '个人照片位置，待添加真实照片');
+    placeholder.setAttribute('aria-label', '个人照片');
     const photoLabel = element('span', 'home-about-photo-label', '个人照片');
-    const photoNote = element('span', 'home-about-photo-note', 'PORTRAIT / TO BE ADDED');
+    const photoNote = element('span', 'home-about-photo-note', 'HUANG / PORTRAIT');
     photoLabel.setAttribute('aria-hidden', 'true');
     photoNote.setAttribute('aria-hidden', 'true');
     placeholder.append(photoLabel, photoNote);
@@ -51,7 +51,7 @@
       const image = element('img', 'home-about-photo-image');
       image.alt = profile.photoAlt;
       image.dataset.cmsMediaKey = 'home-about-portrait';
-      image.loading = 'lazy';
+      image.loading = 'eager';
       image.decoding = 'async';
       image.addEventListener('load', () => { image.style.visibility = 'visible'; placeholder.hidden = true; });
       image.addEventListener('error', () => { image.style.visibility = 'hidden'; placeholder.hidden = false; });

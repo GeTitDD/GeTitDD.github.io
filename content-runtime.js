@@ -5,6 +5,9 @@
   const navigationStyle = document.createElement('style');
   navigationStyle.id = 'portfolio-primary-navigation';
   navigationStyle.textContent = `
+    footer [data-portfolio-footer-link] { display:inline-flex!important; align-items:center; width:max-content!important; max-width:100%; height:auto!important; flex:none!important; white-space:nowrap!important; color:#111!important; font-family:Inter,sans-serif!important; font-size:14px!important; line-height:1.5!important; text-decoration:none!important; }
+    footer [data-portfolio-footer-link]:hover { opacity:.6; }
+    footer [data-portfolio-footer-link]:focus-visible { outline:1px solid currentColor; outline-offset:4px; }
     nav.framer-cSZEg :is(a.framer-1gci7t5,a.framer-1f6tv5q),
     .framer-juKxq [data-framer-name="Mobile Menu"] :is(a[data-framer-name="Menu Item B"],a[data-framer-name="Menu Item C"]),
     .wr-header nav :is(a[href="/studio"],a[href="/feed"]),
@@ -100,6 +103,16 @@
     const target=(page.projectRoutes?.[key] || key).split(/[?#]/)[0];
     const label=page.projectLabels?.[target] || page.projectLabels?.[key];
     return label?.includes('\n') ? label : undefined;
+  }
+  function projectSummary(el, page) {
+    if (!page.projectSummaries || !el.matches('p')) return;
+    const link = el.closest('a[href]');
+    if (!link?.querySelector('img')) return;
+    const url = new URL(link.href, location.href);
+    if (url.origin !== location.origin) return;
+    const key = url.pathname.replace(/^\/live\//, '/').replace(/\.html$/, '');
+    const target = (page.projectRoutes?.[key] || key).split(/[?#]/)[0];
+    return page.projectSummaries[target];
   }
   const labelCanvas=document.createElement('canvas');
   function fitCardLabel(el, original, lines) {
@@ -424,6 +437,24 @@
     });
   }
   function syncPortfolioBranding() {
+    document.querySelectorAll('footer p,footer h4').forEach(label => {
+      if (!['social', '浏览与联系'].includes(label.textContent.trim().toLowerCase())) return;
+      if (label.textContent !== '浏览与联系') label.textContent = '浏览与联系';
+      for (let group = label.parentElement; group && group.tagName !== 'FOOTER'; group = group.parentElement) {
+        const links = Array.from(group.querySelectorAll('a[href]'));
+        if (links.length !== 3) continue;
+        const destinations = [['/work.html', '核心项目'], ['/work/transformer-and-llms.html', '思考与专题'], ['/contacts.html', '联系方式']];
+        links.forEach((link, index) => {
+          const [href, text] = destinations[index];
+          link.removeAttribute('data-portfolio-credit');
+          if (!link.hasAttribute('data-portfolio-footer-link')) link.setAttribute('data-portfolio-footer-link', '');
+          if (link.getAttribute('href') !== href) link.setAttribute('href', href);
+          if (link.getAttribute('aria-label') !== text) link.setAttribute('aria-label', text);
+          if (link.textContent !== text) link.textContent = text;
+        });
+        break;
+      }
+    });
     document.querySelectorAll('footer .framer-fit-text').forEach(frame=>{
       const svg=frame.closest('svg');
       if(svg && frame.textContent.trim()==='Huang@' && !svg.hasAttribute('data-portfolio-wordmark'))svg.setAttribute('data-portfolio-wordmark','');
@@ -465,6 +496,10 @@
     const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
     let node;
     while((node=walker.nextNode())) {
+      if (node.nodeValue.trim().toLowerCase() === 'template handcrafted by' && node.parentElement.closest('footer')) {
+        node.nodeValue = node.nodeValue.replace(node.nodeValue.trim(), '设计与工程');
+        continue;
+      }
       if(!/m[oö]bius|wearemobis/i.test(node.nodeValue) || node.parentElement.closest('script,style,noscript,textarea,pre,code'))continue;
       node.nodeValue=node.nodeValue
         .replace(/hello@(?:mobius\.(?:com|studio)|wearemobis\.com)/gi,'联系交流')
@@ -535,8 +570,9 @@
       if(!page.texts[key] && !page.texts[h+':1'])key=displayKeys.get(o.text.replace(/\s+/g,'')) || key;
       const e=page.texts[key] || page.texts[h+':1'];
       const label=cardLabel(el,page);
-      if(!e && !label) return;
-      updateText(el,o,label || e.value,!label && e.value===e.orig,Boolean(label),!label && e?.segments);
+      const summary=projectSummary(el,page);
+      if(!e && !label && !summary) return;
+      updateText(el,o,label || summary || e.value,!label && !summary && e.value===e.orig,Boolean(label),!label && !summary && e?.segments);
       next.push({el,key,kind:'text',group:section(el)});
     });
     document.querySelectorAll('img,video,source').forEach(el=>{
