@@ -76,7 +76,7 @@
     current = (index + items.length) % items.length;
     const item = items[current];
     const source = item.querySelector('img');
-    picture.src = source.currentSrc || source.src;
+    picture.src = source.dataset.lightboxSrc || source.src || source.currentSrc;
     picture.alt = source.alt;
     const sourceWidth = Number(source.getAttribute('width'));
     const sourceHeight = Number(source.getAttribute('height'));

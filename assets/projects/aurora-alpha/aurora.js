@@ -47,7 +47,7 @@
   function selectImage(index) {
     current = (index + photos.length) % photos.length;
     const item = photos[current], source = item.querySelector('img');
-    picture.src = source.currentSrc || source.src;
+    picture.src = source.dataset.lightboxSrc || source.src || source.currentSrc;
     picture.alt = source.alt;
     const sourceWidth = Number(source.getAttribute('width'));
     const sourceHeight = Number(source.getAttribute('height'));

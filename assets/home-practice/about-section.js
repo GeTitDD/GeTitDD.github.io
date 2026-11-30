@@ -51,7 +51,7 @@
       const image = element('img', 'home-about-photo-image');
       image.alt = profile.photoAlt;
       image.dataset.cmsMediaKey = 'home-about-portrait';
-      image.loading = 'eager';
+      image.loading = 'lazy';
       image.decoding = 'async';
       image.addEventListener('load', () => { image.style.visibility = 'visible'; placeholder.hidden = true; });
       image.addEventListener('error', () => { image.style.visibility = 'hidden'; placeholder.hidden = false; });

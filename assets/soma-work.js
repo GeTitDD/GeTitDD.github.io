@@ -180,7 +180,7 @@
   }
   function showImage(direction) {
     const source = pictures[index].image;
-    const image = document.createElement('img'); image.src = source.currentSrc || source.src; image.alt = source.alt;
+    const image = document.createElement('img'); image.src = source.dataset.lightboxSrc || source.src || source.currentSrc; image.alt = source.alt;
     configureImage(image);
     const old = activeImage; activeImage = image;
     counter.textContent = (index + 1) + ' / ' + pictures.length;

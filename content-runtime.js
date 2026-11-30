@@ -597,12 +597,13 @@
       }
       if(el.tagName==='VIDEO' && e.poster) {
         const poster=changed?e.poster:o.poster;
-        if(el.getAttribute('poster')!==poster) {
+        if(window.portfolioDeferPoster?.(el,poster)) { /* Loaded when near the viewport. */ }
+        else if(el.getAttribute('poster')!==poster && el.dataset.deliveryPoster!==poster) {
           if(poster)el.setAttribute('poster',poster);else el.removeAttribute('poster');
         }
       }
       if(el.getAttribute('src')!==src) {el.setAttribute('src',src); if(el.tagName==='SOURCE') el.parentElement.load?.();}
-      if(changed) el.removeAttribute('srcset'); else if(o.srcset && el.getAttribute('srcset')!==o.srcset) el.setAttribute('srcset',o.srcset);
+      if(changed && el.getAttribute('data-delivery-src')!==src.split('?')[0]) el.removeAttribute('srcset'); else if(!changed && o.srcset && el.getAttribute('srcset')!==o.srcset) el.setAttribute('srcset',o.srcset);
       if(visible(el)) next.push({el,key,kind:'media',group:section(el)});
     });
     entries=next.sort((a,b)=>a.el===b.el?0:(a.el.compareDocumentPosition(b.el)&Node.DOCUMENT_POSITION_FOLLOWING?-1:1));
