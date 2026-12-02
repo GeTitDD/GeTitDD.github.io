@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg aria-labelledby="aa-cycle-title aa-cycle-desc" height="900" role="img" viewBox="0 0 1200 900" width="1200" xmlns="http://www.w3.org/2000/svg">
+<title id="aa-cycle-title">Using counterexamples to drive semantic revision</title>
+<desc id="aa-cycle-desc">The study starts from source materials and semantic constraints, sequentially constructing candidates, checking constraints, feeding back counterexamples, revising and rechecking, and then returning to candidates. The confirmed definition, implementation and verification records are accumulated into module versions.</desc>
+<defs>
+<marker id="aa-cycle-arrow" markerHeight="10" markerWidth="10" orient="auto-start-reverse" refX="8" refY="5"><path d="M2 1L8 5L2 9" fill="none" stroke="#526d66" stroke-width="1.5"/></marker>
+</defs>
+<rect fill="#e1e6e4" height="900" width="1200"/>
+<g fill="#243a38" font-family="Inter Display,Inter,PingFang SC,Hiragino Sans GB,sans-serif">
+<text font-size="16" letter-spacing="2" x="70" y="66">CEGIS-INSPIRED / SEMANTIC DEVELOPMENT</text>
+<text font-size="44" font-weight="600" x="70" y="124">Using counterexamples to drive semantic revision</text>
+<rect fill="#f2f4f2" height="90" rx="2" width="1060" x="70" y="164"/>
+<text font-size="26" x="100" y="219">Source material · Confirm meaning · Applicable conditions · Timing relationship</text>
+<g fill="#f7f8f6" stroke="#91a39c" stroke-width="1.5">
+<rect height="164" rx="2" width="440" x="100" y="310"/>
+<rect height="164" rx="2" width="440" x="660" y="310"/>
+<rect height="164" rx="2" width="440" x="660" y="550"/>
+<rect height="164" rx="2" width="440" x="100" y="550"/>
+</g>
+<g fill="none" marker-end="url(#aa-cycle-arrow)" stroke="#526d66" stroke-width="2">
+<path d="M548 392H645"/>
+<path d="M880 483V535"/>
+<path d="M652 632H555"/>
+<path d="M320 541V489"/>
+</g>
+<g fill="#667e75" font-size="16" letter-spacing="1">
+<text x="132" y="348">01 / CANDIDATE</text>
+<text x="692" y="348">02 / VERIFY</text>
+<text x="692" y="588">03 / COUNTEREXAMPLE</text>
+<text x="132" y="588">04 / REFINE</text>
+</g>
+<g font-size="34" font-weight="600">
+<text x="132" y="398">Build candidates</text>
+<text x="692" y="398">Verify constraints</text>
+<text x="692" y="638">Counterexample feedback</text>
+<text x="132" y="638">Revise &amp; recheck</text>
+</g>
+<g fill="#526d66" font-size="25">
+<text x="132" y="440">Express concepts, relationships and implementations</text>
+<text x="692" y="440">Check meaning with candidate actions</text>
+<text x="692" y="680">Positioning deviation and trigger conditions</text>
+<text x="132" y="680">Adjust definition or implementation, check again</text>
+</g>
+<rect fill="#243a38" height="86" rx="2" width="1060" x="70" y="766"/>
+<text fill="#f2f4f2" font-size="24.33" x="100" y="818">Definition, implementation and verification records after module version/association confirmation</text>
+</g>
+</svg>

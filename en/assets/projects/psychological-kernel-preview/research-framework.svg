@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg aria-labelledby="title desc" height="900" role="img" viewBox="0 0 1200 900" width="1200" xmlns="http://www.w3.org/2000/svg">
+<title id="title">Input, state interface and response verification framework of psychological kernel</title>
+<desc id="desc">The event situation and character characteristics are input into the lightweight model to generate a nine-axis zero-to-one state, which is then accepted by the structure, mechanism response and game migration.</desc>
+<rect fill="#f0eef1" height="900" width="1200"/>
+<g fill="#25242a" font-family="Inter, PingFang SC, sans-serif">
+<text fill="#686371" font-size="17" font-weight="700" letter-spacing="2.5" x="58" y="68">PSYCHOLOGICAL KERNEL / SYSTEM MAP</text>
+<text font-size="40" font-weight="700" x="58" y="132">Situational input to generate verifiable character states</text>
+<text fill="#5d5964" font-size="19.15" x="58" y="177">Interface structure and psychological response layered acceptance. Readable output does not mean that the mechanism is effective.</text>
+<rect fill="#e7e9ed" height="292" rx="8" stroke="#858d9a" stroke-width="2" width="310" x="54" y="232"/>
+<text fill="#646e7b" font-size="16" font-weight="700" letter-spacing="1.4" x="82" y="278">01 / INPUT</text>
+<text font-size="27" font-weight="700" x="82" y="330">Structured input</text>
+<text fill="#4e5159" font-size="19" x="82" y="378">Four situational facts</text>
+<text fill="#4e5159" font-size="19" x="82" y="411">Twelve character traits</text>
+<text fill="#707784" font-size="15" x="82" y="474">Characteristics not provided retain null</text>
+<path d="M376 378h56m-12-10 12 10-12 10" fill="none" stroke="#88838f" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<rect fill="#e8e2ec" height="292" rx="8" stroke="#81738d" stroke-width="2" width="310" x="444" y="232"/>
+<text fill="#6c5d79" font-size="16" font-weight="700" letter-spacing="1.4" x="472" y="278">02 / MODEL</text>
+<text font-size="23.14" font-weight="700" x="472" y="330">Lightweight state model</text>
+<text fill="#4e4855" font-size="19" x="472" y="378">Generate fixed JSON contract</text>
+<text fill="#4e4855" font-size="19" x="472" y="411">Nine status axes · 0–1</text>
+<text fill="#756a7e" font-size="10.00" lengthAdjust="spacingAndGlyphs" textLength="270.0" x="472" y="474">The field definition is fixed and the value can be input as needed.</text>
+<path d="M766 378h56m-12-10 12 10-12 10" fill="none" stroke="#88838f" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<rect fill="#e9e8de" height="292" rx="8" stroke="#89876d" stroke-width="2" width="310" x="834" y="232"/>
+<text fill="#706f58" font-size="16" font-weight="700" letter-spacing="1.4" x="862" y="278">03 / EVALUATION</text>
+<text font-size="23.22" font-weight="700" x="862" y="330">Hierarchical acceptance</text>
+<text fill="#505047" font-size="19" x="862" y="378">Format · Direction · Stability</text>
+<text fill="#505047" font-size="16.66" x="862" y="411">Selectivity · Downstream adaptation</text>
+<text fill="#73715e" font-size="15" x="862" y="474">Discuss migration after verification</text>
+<path d="M599 525v54m-10-12 10 12 10-12" fill="none" stroke="#88838f" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<rect fill="#fff" height="158" rx="8" stroke="#aaa7ae" stroke-width="2" width="850" x="175" y="594"/>
+<text fill="#686371" font-size="16" font-weight="700" letter-spacing="1.5" text-anchor="middle" x="600" y="642">CURRENT RESEARCH DECISION</text>
+<text font-size="28" font-weight="700" text-anchor="middle" x="600" y="689">JSON structure passes ≠ psychological mechanism passes</text>
+<text fill="#5d5964" font-size="16" text-anchor="middle" x="600" y="724">This round of project migration REJECT · Psychological validity INCONCLUSIVE</text>
+<text fill="#6a6670" font-size="15" x="58" y="824">Research middleware interfaces and response mechanisms; no claim has been made to demonstrate NPC behavior or game performance.</text>
+</g>
+</svg>

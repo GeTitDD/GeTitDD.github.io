@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg aria-labelledby="title desc" height="900" role="img" viewBox="0 0 1200 900" width="1200" xmlns="http://www.w3.org/2000/svg">
+<title id="title">Summary of psychological kernel interface and mechanism verification</title>
+<desc id="desc">All 220 constrained confirmation inputs generated legal JSON, and 16 unconstrained format diagnoses also passed; however, the stability of the self-efficacy curve was 37.5%, the autonomous concern visible response was 0, and the project migration failed.</desc>
+<rect fill="#f0eef1" height="900" width="1200"/>
+<g fill="#25242a" font-family="Inter, PingFang SC, sans-serif">
+<text fill="#686371" font-size="17" font-weight="700" letter-spacing="2.5" x="58" y="68">VALIDATION SUMMARY / EVIDENCE STATUS</text>
+<text font-size="32.29" font-weight="700" x="58" y="132">The structure is reliable, but the mechanism still needs to be strengthened</text>
+<text fill="#5d5964" font-size="20" x="58" y="177">Format checks and behavioral response checks answer different questions.</text>
+<rect fill="#e4ece5" height="160" rx="8" stroke="#557c68" stroke-width="2" width="1090" x="54" y="225"/>
+<rect fill="#557c68" height="160" rx="4" width="9" x="54" y="225"/>
+<text fill="#557c68" font-size="16" font-weight="700" letter-spacing="1.4" x="88" y="270">FORMAT CONTRACT / JSON STRUCTURE</text>
+<text font-size="28" font-weight="700" x="88" y="323">220 / 220</text>
+<text fill="#48534b" font-size="19" x="260" y="323">Historical confirmation input generates legal and complete JSON</text>
+<text fill="#526056" font-size="16" x="88" y="359">Another 16 / 16 unconstrained format diagnosis passed; only format evidence, not semantic validity.</text>
+<rect fill="#f1e8df" height="210" rx="8" stroke="#bd7950" stroke-width="2" width="530" x="54" y="408"/>
+<rect fill="#bd7950" height="210" rx="4" width="9" x="54" y="408"/>
+<text fill="#a56540" font-size="16" font-weight="700" letter-spacing="1.4" x="88" y="453">DOMAIN SELF-EFFICACY</text>
+<text font-size="24" font-weight="700" x="88" y="514">Curve stability</text>
+<text fill="#a56540" font-size="46" font-weight="700" x="88" y="573">37.5%</text>
+<text fill="#695246" font-size="16" x="258" y="571">Directional response, insufficient stability</text>
+<rect fill="#e8e9ee" height="210" rx="8" stroke="#69728b" stroke-width="2" width="530" x="614" y="408"/>
+<rect fill="#69728b" height="210" rx="4" width="9" x="614" y="408"/>
+<text fill="#58627b" font-size="16" font-weight="700" letter-spacing="1.4" x="648" y="453">AUTONOMY PRIORITY</text>
+<text font-size="24" font-weight="700" x="648" y="514">Visible responses and trends</text>
+<text fill="#58627b" font-size="46" font-weight="700" x="648" y="573">0</text>
+<text fill="#555a68" font-size="16" x="704" y="571">Input changes did not bring expected response</text>
+<rect fill="#fff" height="142" rx="8" stroke="#77727f" stroke-width="2" width="1090" x="54" y="642"/>
+<text fill="#686371" font-size="16" font-weight="700" letter-spacing="1.4" x="88" y="688">MIGRATION GATE</text>
+<text font-size="28" font-weight="700" x="88" y="745">Project migration REJECT</text>
+<text fill="#5d5964" font-size="22" x="454" y="745">·</text>
+<text font-size="28" font-weight="700" x="492" y="745">Psychological validity INCONCLUSIVE</text>
+<text fill="#6a6670" font-size="15" x="58" y="838">Single training seed 0 · Validation set was used before, not new blind test · Synthetic reference is not independent human psychological truth</text>
+</g>
+</svg>

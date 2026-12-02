@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg aria-labelledby="title desc" height="900" role="img" viewBox="0 0 1200 900" width="1200" xmlns="http://www.w3.org/2000/svg">
+<title id="title">Scope of conclusions from small model empirical studies</title>
+<desc id="desc">distinguish between contextual experience gains supported by direct evaluations, single-world single-seed exploration results, and sustained weighted capacity gains for which evidence has not yet been obtained.</desc>
+<rect fill="#f2f2ec" height="900" width="1200"/>
+<g fill="#222923" font-family="Inter, PingFang SC, sans-serif">
+<text fill="#66746a" font-size="17" font-weight="700" letter-spacing="2.5" x="58" y="67">CONCLUSION SCOPE / EVIDENCE BOUNDARIES</text>
+<text font-size="32.17" font-weight="700" x="58" y="130">Which conclusions are established and which ones still need to be verified</text>
+<text fill="#586159" font-size="20" x="58" y="176">Read the observations together with the strength of the evidence.</text>
+<rect fill="#e4ece5" height="170" rx="8" stroke="#557c68" stroke-width="2" width="1096" x="52" y="228"/>
+<rect fill="#557c68" height="170" rx="5" width="10" x="52" y="228"/>
+<text fill="#557c68" font-size="17" font-weight="700" letter-spacing="1.6" x="88" y="276">SUPPORTED IN THE TESTED SETTING</text>
+<text font-size="25.06" font-weight="700" x="88" y="325">In controlled tasks, contextual experience is associated with higher task success rates</text>
+<text fill="#465149" font-size="17" x="88" y="365">Conclusion scope: Experience as inference context input; reported as Test/OOD with respective fixed denominators.</text>
+<rect fill="#f1e8df" height="170" rx="8" stroke="#bd7950" stroke-width="2" width="1096" x="52" y="421"/>
+<rect fill="#bd7950" height="170" rx="5" width="10" x="52" y="421"/>
+<text fill="#a56540" font-size="17" font-weight="700" letter-spacing="1.6" x="88" y="469">EXPLORATORY OBSERVATION</text>
+<text font-size="26.13" font-weight="700" x="88" y="518">Negative experience error correction in games, observing local behavioral changes</text>
+<text fill="#5c4d43" font-size="17" x="88" y="558">Scope of conclusion: Single world to explore and single optimization seed; not proof of reinforcement learning or general game capabilities.</text>
+<rect fill="#e8e9ee" height="170" rx="8" stroke="#69728b" stroke-width="2" width="1096" x="52" y="614"/>
+<rect fill="#69728b" height="170" rx="5" width="10" x="52" y="614"/>
+<text fill="#58627b" font-size="17" font-weight="700" letter-spacing="1.6" x="88" y="662">NOT ESTABLISHED</text>
+<text font-size="25.61" font-weight="700" x="88" y="711">Long-term weight capacity growth and reliable training-specific experience utilization</text>
+<text fill="#4d5362" font-size="14.88" x="88" y="751">The current comparison does not support this conclusion; retaining the negative results avoids writing contextual benefits as the model learned from experience.</text>
+<text fill="#707872" font-size="15" x="58" y="838">The results correspond to their respective branches, budgets, data sources and evaluation conditions, and explanations are not combined across branches.</text>
+</g>
+</svg>

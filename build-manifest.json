@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T14:36:52.997417+00:00",
+  "generatedAt": "2026-12-02T14:04:40.030057+00:00",
   "siteUrl": "https://getitdd.github.io/",
   "publicPages": 19,
-  "assets": 632,
+  "assets": 634,
   "routeMap": {
     "/": "/",
     "/work": "/work.html",
@@ -303,5 +303,15 @@
       "media": 10
     }
   },
-  "sourceContentHash": "2c8681076895feb31d198495056a6a02fa22d7232b07053cb3eb82803c2a6479"
+  "sourceContentHash": "2c8681076895feb31d198495056a6a02fa22d7232b07053cb3eb82803c2a6479",
+  "locales": {
+    "zh-CN": {
+      "prefix": "/",
+      "pages": 19
+    },
+    "en": {
+      "prefix": "/en/",
+      "pages": 19
+    }
+  }
 }

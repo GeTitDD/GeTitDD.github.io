@@ -45,7 +45,7 @@
   document.addEventListener('click', event => {
     if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     const link = event.target.closest?.('a[href]');
-    if (!link || link.hasAttribute('download') || link.target === '_blank') return;
+    if (!link || link.hasAttribute('download') || link.target === '_blank' || link.hasAttribute('data-language-switch')) return;
     const raw = link.getAttribute('href');
     if (!raw || raw.startsWith('#')) return;
     const url = new URL(link.href, document.baseURI);

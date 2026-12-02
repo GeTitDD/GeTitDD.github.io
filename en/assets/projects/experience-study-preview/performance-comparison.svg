@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg aria-labelledby="title desc" height="900" role="img" viewBox="0 0 1200 900" width="1200" xmlns="http://www.w3.org/2000/svg">
+<title id="title">Comparison of small model task winning rates under external experience input conditions</title>
+<desc id="desc">Memoryless condition vs. condition providing relevant experience for the same frozen base: Test 39/120 vs. 99/120, OOD 15/48 vs. 43/48 respectively. Results describe contextual empirical input and do not represent weight training gains.</desc>
+<rect fill="#f2f2ec" height="900" width="1200"/>
+<g fill="#222923" font-family="Inter, PingFang SC, sans-serif">
+<text fill="#66746a" font-size="17" font-weight="700" letter-spacing="2.5" x="58" y="67">CONTROLLED TASKS / CONTEXT EXPERIENCE</text>
+<text font-size="39" font-weight="700" x="58" y="130">Relevant experience input and no memory condition</text>
+<text fill="#586159" font-size="20" x="58" y="176">Same Frozen Base · Victory Round / Fixed Evaluation Total Rounds</text>
+<rect fill="#fff" height="250" rx="8" stroke="#d3d8d1" width="1096" x="52" y="220"/>
+<text fill="#66746a" font-size="18" font-weight="700" letter-spacing="1.5" x="86" y="270">TEST / 120 rounds</text>
+<text font-size="21" x="86" y="333">No memory</text>
+<rect fill="#e5e8e2" height="32" rx="4" width="620" x="330" y="307"/>
+<rect fill="#727c74" height="32" rx="4" width="201.5" x="330" y="307"/>
+<text font-size="23" font-weight="700" x="975" y="333">39 / 120</text>
+<text font-size="21" x="86" y="400">Relevant experience</text>
+<rect fill="#e5e8e2" height="32" rx="4" width="620" x="330" y="374"/>
+<rect fill="#56836d" height="32" rx="4" width="511.5" x="330" y="374"/>
+<text font-size="23" font-weight="700" x="975" y="400">99 / 120</text>
+<text fill="#6b746d" font-size="15" x="330" y="441">32.5%</text>
+<text fill="#496e59" font-size="15" x="804" y="441">82.5%</text>
+<rect fill="#fff" height="250" rx="8" stroke="#d3d8d1" width="1096" x="52" y="496"/>
+<text fill="#66746a" font-size="18" font-weight="700" letter-spacing="1.5" x="86" y="546">OOD / 48 rounds</text>
+<text font-size="21" x="86" y="609">No memory</text>
+<rect fill="#e5e8e2" height="32" rx="4" width="620" x="330" y="583"/>
+<rect fill="#727c74" height="32" rx="4" width="193.8" x="330" y="583"/>
+<text font-size="23" font-weight="700" x="975" y="609">15 / 48</text>
+<text font-size="21" x="86" y="676">Relevant experience</text>
+<rect fill="#e5e8e2" height="32" rx="4" width="620" x="330" y="650"/>
+<rect fill="#56836d" height="32" rx="4" width="555.5" x="330" y="650"/>
+<text font-size="23" font-weight="700" x="975" y="676">43 / 48</text>
+<text fill="#6b746d" font-size="15" x="330" y="717">31.3%</text>
+<text fill="#496e59" font-size="15" x="848" y="717">89.6%</text>
+<text fill="#4f5951" font-size="14.05" x="58" y="793">Fixed denominator includes unreachable cases; controls illustrate contextual experience gains in this evaluation and do not demonstrate weight training or long-term capability growth.</text>
+<text fill="#7a817b" font-size="14" x="58" y="832">Source: Case A frozen evidence set·Each experimental branch is not mixed for univariate comparison</text>
+</g>
+</svg>
