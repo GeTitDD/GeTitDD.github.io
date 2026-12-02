@@ -26,10 +26,10 @@
   function routeKey() {
     if(STATIC_MODE && document.documentElement.dataset.portfolioRoute)return document.documentElement.dataset.portfolioRoute;
     const p=location.pathname;
-    if (p==="/en/" || /\/live\/(?:index|home(?:\.raw)?)\.html$/.test(p)) return "/en/";
+    if (p==='/' || /\/live\/(?:index|home(?:\.raw)?)\.html$/.test(p)) return '/';
     const m=p.match(/\/live\/(.+)\.html$/);
-    if(m) return "/en/"+m[1].replace(/^legal-(terms|privacy)$/, (_,v)=>'legal/'+(v==='terms'?'terms-of-service':'privacy-policy'));
-    return p.replace(/\/$/,'') || "/en/";
+    if(m) return '/'+m[1].replace(/^legal-(terms|privacy)$/, (_,v)=>'legal/'+(v==='terms'?'terms-of-service':'privacy-policy'));
+    return p.replace(/\/$/,'') || '/';
   }
   function visible(el) { const r=el.getBoundingClientRect(); return r.width>=8 && r.height>=6; }
   function section(el) {
@@ -61,7 +61,7 @@
       if(!el.isConnected){previewMotion.delete(el);return;}
       const rect=el.getBoundingClientRect();
       const progress=Math.max(0,Math.min(1,(innerHeight-rect.top)/(innerHeight/2)));
-      const bounded=routeKey()==="/en/" && el.matches('h3') && el.closest('[data-framer-name="Scramble"]');
+      const bounded=routeKey()==='/' && el.matches('h3') && el.closest('[data-framer-name="Scramble"]');
       items.forEach((item,index)=>{
         const offset=wordOffsets[index%wordOffsets.length];
         const scatter=bounded?portfolioScatterOffset(item.node,rect.left,document.documentElement.clientWidth,innerHeight,{x:offset[0],y:offset[1]},1000,index):{x:offset[0],y:offset[1]};
@@ -99,7 +99,7 @@
     if (!link?.querySelector('img')) return;
     const url=new URL(link.href,location.href);
     if (url.origin!==location.origin) return;
-    const key=url.pathname.replace(/^\/en(?=\/|$)/,'').replace(/^\/live\//,"/en/").replace(/\.html$/,'');
+    const key=url.pathname.replace(/^\/en(?=\/|$)/,'').replace(/^\/live\//,'/').replace(/\.html$/,'');
     const target=(page.projectRoutes?.[key] || key).split(/[?#]/)[0].replace(/^\/en(?=\/|$)/, '');
     const label=page.projectLabels?.[target] || page.projectLabels?.[key];
     return label?.includes('\n') ? label : undefined;
@@ -110,7 +110,7 @@
     if (!link?.querySelector('img')) return;
     const url = new URL(link.href, location.href);
     if (url.origin !== location.origin) return;
-    const key = url.pathname.replace(/^\/en(?=\/|$)/, '').replace(/^\/live\//, "/en/").replace(/\.html$/, '');
+    const key = url.pathname.replace(/^\/en(?=\/|$)/, '').replace(/^\/live\//, '/').replace(/\.html$/, '');
     const target = (page.projectRoutes?.[key] || key).split(/[?#]/)[0].replace(/^\/en(?=\/|$)/, '');
     return page.projectSummaries[target];
   }
@@ -217,7 +217,7 @@
           : Array.from(text));
         // Intro words are separate flex items; keep closing punctuation
         // attached to the preceding word so it cannot start a new line.
-        if(routeKey()==="/en/" && el.closest('[data-framer-name="Intro"],[data-framer-name="Scramble"]')) {
+        if(routeKey()==='/' && el.closest('[data-framer-name="Intro"],[data-framer-name="Scramble"]')) {
           for(let i=units.length-1;i>0;i--) {
             if(/^[，。！？、；：）】》」』”’]+$/.test(units[i])) {
               units.splice(i-1,2,units[i-1]+units[i]);
@@ -238,7 +238,7 @@
       };
       // Keep each homepage manifesto paragraph in its existing animation group.
       const paragraphs=value.split(/\n\s*\n/);
-      const groups=routeKey()==="/en/" && el.closest('[data-framer-name="Scramble"]')
+      const groups=routeKey()==='/' && el.closest('[data-framer-name="Scramble"]')
         && paragraphs.length>1 && el.children.length===paragraphs.length
         ? Array.from(el.children).map(group=>original.slots.filter(item=>group.contains(item.node)))
         : null;
@@ -256,7 +256,7 @@
       const name=links.find(link=>{
         const rect=link.getBoundingClientRect();
         const href=new URL(link.href,location.href);
-        return href.origin===location.origin && ["/en/", '/live/index.html'].includes(href.pathname)
+        return href.origin===location.origin && ['/', '/live/index.html'].includes(href.pathname)
           && rect.width>0 && rect.width<box.width && Math.abs(rect.left-box.left)<4
           && Math.abs(rect.top-box.top)<lineHeight/2;
       });
@@ -374,7 +374,7 @@
       document.querySelectorAll('a[href]').forEach(link=>{
         const url=new URL(link.href,location.href);
         if(url.origin!==location.origin)return;
-        const key=url.pathname.replace(/^\/en(?=\/|$)/,'').replace(/^\/live\//,"/en/").replace(/\.html$/,'');
+        const key=url.pathname.replace(/^\/en(?=\/|$)/,'').replace(/^\/live\//,'/').replace(/\.html$/,'');
         if(!hidden.has(key))return;
         const parent=link.closest('[data-framer-name]');
         const tile=parent && /^\d+$/.test(parent.dataset.framerName||'') ? parent : link;
@@ -385,13 +385,13 @@
     if(page.projectRoutes)document.querySelectorAll('a[href]').forEach(link=>{
       const url=new URL(link.href,location.href);
       if(url.origin!==location.origin)return;
-      const key=url.pathname.replace(/^\/en(?=\/|$)/,'').replace(/^\/live\//,"/en/").replace(/\.html$/,'');
+      const key=url.pathname.replace(/^\/en(?=\/|$)/,'').replace(/^\/live\//,'/').replace(/\.html$/,'');
       const target=page.projectRoutes[key];
       if(target)link.href=target+url.search+url.hash;
     });
     if(page.projectLabels)document.querySelectorAll('a[href]').forEach(link=>{
       const pathname=new URL(link.href,location.href).pathname;
-      const key=pathname.replace(/^\/live\//,"/en/").replace(/\.html$/,'');
+      const key=pathname.replace(/^\/live\//,'/').replace(/\.html$/,'');
       const title=page.projectLabels[key];
       if(!title)return;
       const description=title.replace(/\n/g,' ').replace(/([：:]) +/g,'$1');
@@ -476,7 +476,7 @@
         (/templatoria\.com/.test(href)?'author':/framer\.link\/drukarov|^https:\/\/(?:www\.)?framer\.com\/?$/.test(href)?'brand':null);
       if(!kind)return;
       link.dataset.portfolioCredit=kind;
-      if(href!=="/en/")link.setAttribute('href',"/en/");
+      if(href!=='/')link.setAttribute('href','/');
       link.removeAttribute('target');
       if(link.getAttribute('aria-label')!=='Huang')link.setAttribute('aria-label','Huang');
       const pairs=Array.from(link.querySelectorAll('div')).filter(element=>element.children.length===2 && Array.from(element.children).every(child=>child.tagName==='DIV' && child.children.length===0));
@@ -579,7 +579,7 @@
       let o=mediaOriginals.get(el);
       if(!o) {
         const src=el.getAttribute('src'); if(!src) return;
-        const sourceKey=el.getAttribute('data-cms-media-key') || hash(src.split("/en/").pop().split('?')[0]);
+        const sourceKey=el.getAttribute('data-cms-media-key') || hash(src.split('/').pop().split('?')[0]);
         const key=page.mediaAliases?.[sourceKey] || sourceKey;
         o={key,src:page.media[key]?.src || src,srcset:el.getAttribute('data-cms-original-srcset') || el.getAttribute('srcset'),poster:el.getAttribute('poster')};
         mediaOriginals.set(el,o);

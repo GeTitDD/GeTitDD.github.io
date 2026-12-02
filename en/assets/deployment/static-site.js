@@ -30,7 +30,7 @@
   }
 
   function restoreDocumentRoute() {
-    const expected = destinationFor(document.documentElement.dataset.portfolioRoute || "/en/");
+    const expected = destinationFor(document.documentElement.dataset.portfolioRoute || '/');
     const destination = destinationFor(location.pathname);
     if (!expected || !destination) return;
     const next = new URL(destination, location.origin);

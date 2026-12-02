@@ -3,7 +3,7 @@
   let page;
   try { page = JSON.parse(document.getElementById('cms-page-seed')?.textContent || '{}'); } catch { return; }
   if (!Array.isArray(page.galleryFigures)) return;
-  const filename = src => src.split("/en/").pop().split('?')[0];
+  const filename = src => src.split('/').pop().split('?')[0];
   const figures = new Map(page.galleryFigures.map(figure => [filename(figure.src), figure]));
   const cover = page.media?.['96ab4e27']?.value;
   const bound = new WeakSet();

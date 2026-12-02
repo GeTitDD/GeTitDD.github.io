@@ -54,7 +54,7 @@
           child.tagName === 'DIV' && child.children.length === 0));
       if (!pairs.length) return;
       link.dataset.topicCredit = kind;
-      link.setAttribute('href', "/en/");
+      link.setAttribute('href', '/');
       link.removeAttribute('target');
       link.setAttribute('aria-label', 'Huang');
       const letters = Array.from(kind === 'brand' ? 'HUANG@' : 'HUANG');

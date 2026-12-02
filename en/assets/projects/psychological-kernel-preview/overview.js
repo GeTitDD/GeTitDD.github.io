@@ -13,7 +13,7 @@
   function apply() {
     scheduled = false;
     document.querySelectorAll('img[src]').forEach(image => {
-      const filename = image.getAttribute('src').split("/en/").pop().split('?')[0];
+      const filename = image.getAttribute('src').split('/').pop().split('?')[0];
       const description = descriptions.get(filename);
       if (!description) return;
       if (image.alt !== description) image.alt = description;

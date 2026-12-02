@@ -11,8 +11,8 @@
  const buttons=[...document.querySelectorAll('[data-branch],[data-split]')];
  let branch='memory',split='test',rows=[];
  const percent=row=>(Number(row.win_rate)*100).toFixed(1)+'%';
- const total=row=>row.victories+"/en/"+row.episodes;
- function find(name,mode='none'){const row=rows.find(r=>r.split===split&&r.name===name&&r.mode===mode);if(!row)throw Error("Missing freeze experiment row:"+split+"/en/"+name+"/en/"+mode);return row;}
+ const total=row=>row.victories+'/'+row.episodes;
+ function find(name,mode='none'){const row=rows.find(r=>r.split===split&&r.name===name&&r.mode===mode);if(!row)throw Error("Missing freeze experiment row:"+split+'/'+name+'/'+mode);return row;}
  function render(){
   const selected=groups[branch].map(([name,mode,label])=>({row:find(name,mode),label}));
   const bars=byId('wr-bars'),table=byId('wr-table');bars.replaceChildren();table.replaceChildren();

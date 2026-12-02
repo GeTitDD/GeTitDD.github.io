@@ -12,9 +12,9 @@
     var MAP = { 'work': "/en/work.html", 'studio': "/en/#about", 'feed': "/en/work.html", 'contacts': "/en/contacts.html",
       'legal/terms-of-service': '/legal/terms-of-service', 'legal/privacy-policy': '/legal/privacy-policy',
       'privacy-policy': '/legal/privacy-policy', 'terms-of-service': '/legal/terms-of-service' };
-    if (!h) return "/en/" + hash;
+    if (!h) return '/' + hash;
     if (MAP[h]) return MAP[h] + hash;
-    if (/^(work|feed)\/[a-z0-9-]+$/.test(h)) return "/en/" + h + hash;
+    if (/^(work|feed)\/[a-z0-9-]+$/.test(h)) return '/' + h + hash;
     if (/\.html$/.test(h)) return null; // 已经是本地页
     return null;
   }
